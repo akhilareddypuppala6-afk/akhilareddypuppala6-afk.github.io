@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akhila Reddy Puppala, Data Scientist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf5f8;--ink:#1d1633;--hema:#3b2a7a;--eos:#c0356d;--mut:#5f5478;--line:#e4d6e2;--slide:#f4cfe0;--nuc:#3b2a7a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120d22;--ink:#efe8f6;--hema:#b2a6f2;--eos:#f27aa8;--mut:#aaa0c4;--line:#2d2449;--slide:#3a1d42;--nuc:#9b8de8}}
+:root[data-theme="dark"]{--bg:#120d22;--ink:#efe8f6;--hema:#b2a6f2;--eos:#f27aa8;--mut:#aaa0c4;--line:#2d2449;--slide:#3a1d42;--nuc:#9b8de8}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
+a{color:var(--hema);text-underline-offset:.2em}
+a:focus-visible,input:focus-visible{outline:3px solid var(--eos);outline-offset:3px}
+header{padding:3.5rem 0 1.5rem}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:700;letter-spacing:-.02em}
+.lede{font-family:Fraunces,Georgia,serif;font-size:clamp(1.2rem,2.6vw,1.6rem);max-width:34rem;margin:1.25rem 0 0;color:var(--mut);line-height:1.4}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.75rem;font-weight:600}
+nav a{text-decoration:none;border-bottom:2px solid var(--line)}
+nav a:hover{border-color:var(--eos)}
+.viewer{position:relative;border-radius:1.25rem;overflow:hidden;border:1px solid var(--line);background:var(--slide);aspect-ratio:2/1;touch-action:pan-y;margin-top:2.25rem}
+.layer{position:absolute;inset:0}
+.layer svg{width:100%;height:100%;display:block}
+.layer.b{filter:hue-rotate(38deg) saturate(.62) brightness(1.1);clip-path:inset(0 0 0 50%)}
+.n{fill:var(--nuc)}.c{fill:var(--eos);opacity:.16}
+.tag{position:absolute;bottom:.75rem;padding:.2rem .7rem;border-radius:2rem;background:var(--bg);color:var(--ink);font-size:.85rem;font-weight:600;border:1px solid var(--line)}
+.tag.l{left:.75rem}.tag.r{right:.75rem}
+.bar{position:absolute;top:0;bottom:0;width:3px;background:var(--bg);left:50%;margin-left:-1.5px;pointer-events:none;box-shadow:0 0 0 1px var(--line)}
+.viewer input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cap{color:var(--mut);font-size:.95rem;margin:.75rem 0 0;max-width:40rem}
+section{padding:3.5rem 0 0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1.5rem}
+.about{max-width:40rem;font-size:1.15rem}
+.proj{border-left:4px solid var(--eos);padding:.25rem 0 .25rem 1.5rem;margin:0 0 2.75rem}
+.proj.minor{border-left-color:var(--line)}
+h3{font-size:1.5rem;font-weight:600}
+.stack{color:var(--mut);margin:.4rem 0 .9rem;font-size:.98rem}
+ul{margin:0;padding-left:1.2rem;max-width:44rem}
+li{margin:.35rem 0}
+.row{display:grid;grid-template-columns:11rem 1fr;gap:1.25rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.row b{font-weight:600}
+.when{color:var(--mut);font-size:.95rem}
+.row h3{font-size:1.2rem}
+.row p{margin:.2rem 0 0}
+footer{padding:4rem 0 3rem}
+footer a{font-family:Fraunces,Georgia,serif;font-size:clamp(1.4rem,4vw,2.2rem);font-weight:600}
+footer p{color:var(--mut);margin:.75rem 0 0}
+@media(max-width:40rem){.row{grid-template-columns:1fr;gap:.25rem}.viewer{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Akhila Reddy Puppala</h1>
+<p class="lede">I turn messy scientific data into datasets and model results that people can trust.</p>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience and education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="viewer" id="viewer">
+<div class="layer a" id="la"></div>
+<div class="layer b" id="lb"></div>
+<div class="bar" id="bar"></div>
+<span class="tag l">Hospital A</span><span class="tag r">Hospital B</span>
+<input type="range" min="2" max="98" value="50" id="rng" aria-label="Compare the same tissue stained at two hospitals">
+</div>
+<p class="cap">Drag across the slide. It is the same tissue stained at two hospitals, and a model can learn the stain instead of the disease. Finding and measuring gaps like this is the work I most want to do.</p>
+</header>
+
+<section>
+<h2>About</h2>
+<p class="about">I hold an MSc in Data Science and Analytics from Maynooth University (2.1). My projects focus on histopathology data curation, batch-effect and confounder detection, and the evaluation of medical-imaging AI models. I build reproducible, quality-controlled pipelines and explain data issues clearly to specialists and non-specialists alike.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<article class="proj">
+<h3>Batch-effect and confounder detection in histopathology data</h3>
+<p class="stack">Python, pandas, scikit-learn, statsmodels, public multi-site histopathology dataset</p>
+<ul>
+<li>Characterised a public multi-hospital histopathology dataset by acquisition site, staining and other metadata to find confounders and batch effects.</li>
+<li>Measured colour and stain variation across sites, visualised it with PCA and UMAP, and tested the differences between sites statistically.</li>
+<li>Showed how site-specific differences affected a trained model, and compared its performance across sites with and without correction such as stain normalisation.</li>
+<li>Wrote up the findings with plots and recommendations that a pathologist and a data team could act on.</li>
+</ul>
+</article>
+
+<article class="proj">
+<h3>Pathology AI model evaluation and failure analysis</h3>
+<p class="stack">Python, PyTorch, scikit-learn</p>
+<ul>
+<li>Trained a baseline classifier on public histopathology image patches and evaluated it with measures beyond accuracy: AUROC, sensitivity, specificity, precision-recall and calibration.</li>
+<li>Broke performance down by site and class, with confidence intervals, to show where the model was reliable and where it was not.</li>
+<li>Carried out error analysis on false positives and false negatives, grouped the failures into types and documented the likely causes.</li>
+<li>Produced a short evidence package covering the model’s performance, limits and recommended use.</li>
+</ul>
+</article>
+
+<article class="proj">
+<h3>Reproducible dataset curation and quality-control pipeline</h3>
+<p class="stack">Python, Git, DVC, pytest, metadata schemas</p>
+<ul>
+<li>Built a pipeline that ingests a public image dataset and its metadata, validates it against a defined schema and controlled terminology, and flags missing, inconsistent or duplicate records.</li>
+<li>Designed a metadata schema and data dictionary inspired by SEND/CDISC-style standards, and tracked data provenance and versions with Git and DVC.</li>
+<li>Added automated quality-control checks and unit tests, and generated a QC report on every run so results could be reproduced.</li>
+<li>Documented how to onboard new data and how to resolve common data issues.</li>
+</ul>
+</article>
+
+<article class="proj minor">
+<h3>Folklore-Landscape Explorer, MSc dissertation</h3>
+<p class="stack">Python, spaCy, BERTopic, Sentence-BERT</p>
+<ul>
+<li>Built a modular end-to-end pipeline covering data ingestion, processing, analysis and visualisation, and evaluated its design choices and limitations in a formal viva.</li>
+<li>Designed the outputs so non-technical users could explore the results without help.</li>
+</ul>
+</article>
+
+<article class="proj minor">
+<h3>Brain tumour detection using deep learning, final-year project</h3>
+<p class="stack">Python, deep learning</p>
+<ul><li>Completed a final-year project applying deep learning in Python to brain tumour detection.</li></ul>
+</article>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<div class="row"><div class="when">September 2025 to September 2026</div><div><h3>MSc Data Science and Analytics</h3><p>Maynooth University, Ireland. Result: 2.1. Coursework in statistical machine learning and data analytics.</p></div></div>
+<div class="row"><div class="when">January 2025 to August 2025</div><div><h3>Technical Associate, Frontend Java Developer</h3><p>Genpact, Hyderabad, India. Worked with cross-functional teams to gather requirements and deliver custom database solutions that improved data accessibility. Developed RESTful APIs and took part in code reviews.</p></div></div>
+<div class="row"><div class="when">January 2020 to January 2024</div><div><h3>BSc Computer Science</h3><p>Mohan Babu University, India. CGPA 8.8 (Merit).</p></div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row"><b>Data science and statistics</b><div>Python, SQL, exploratory analysis, hypothesis testing, confounder and batch-effect detection, performance measures (AUROC, sensitivity, specificity, calibration)</div></div>
+<div class="row"><b>Machine learning evaluation</b><div>Model performance characterisation, error and failure analysis, deep learning, scikit-learn, PyTorch</div></div>
+<div class="row"><b>Data curation and quality</b><div>Metadata schemas, data validation and QC checks, data provenance, documentation</div></div>
+<div class="row"><b>Reproducible workflows</b><div>Git, DVC, unit testing, environment and configuration management</div></div>
+<div class="row"><b>Communication</b><div>Technical documentation, explaining data issues to specialist and non-specialist stakeholders, cross-functional collaboration</div></div>
+</section>
+
+<footer id="contact">
+<h2>Contact</h2>
+<a href="mailto:akhilareddypuppala6@gmail.com">akhilareddypuppala6@gmail.com</a>
+<p><a href="https://www.linkedin.com/in/akhila-reddy-puppala-323967227/" rel="noopener" style="font-size:1.2rem">LinkedIn: Akhila Reddy Puppala</a></p>
+<p>Based in Dublin, Ireland. Eligible to work in Ireland.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+var s=7;function r(){s=(s*16807)%2147483647;return s/2147483647}
+var W=800,H=400,out='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true">';
+for(var i=0;i<260;i++){var x=r()*W,y=r()*H,rx=5+r()*7,ry=rx*(.7+r()*.5),a=Math.round(r()*180);
+out+='<ellipse class="c" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="'+(rx*2.6).toFixed(1)+'" ry="'+(ry*2.6).toFixed(1)+'"/>';
+out+='<ellipse class="n" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="'+rx.toFixed(1)+'" ry="'+ry.toFixed(1)+'" transform="rotate('+a+' '+x.toFixed(1)+' '+y.toFixed(1)+')" opacity="'+(.55+r()*.4).toFixed(2)+'"/>'}
+out+='</svg>';
+document.getElementById('la').innerHTML=out;document.getElementById('lb').innerHTML=out;
+var rng=document.getElementById('rng'),lb=document.getElementById('lb'),bar=document.getElementById('bar');
+function set(){var v=rng.value;lb.style.clipPath='inset(0 0 0 '+v+'%)';bar.style.left=v+'%'}
+rng.addEventListener('input',set);set();
+})();
+</script>
+</body>
+</html>
